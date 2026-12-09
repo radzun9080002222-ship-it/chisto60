@@ -1,0 +1,26 @@
+{
+  "city": "Псков",
+  "cityForms": {
+    "name": "Псков",
+    "prepositional": "Пскове",
+    "genitive": "Пскова"
+  },
+  "region": "Псковская область",
+  "domain": "chisto60.ru",
+  "pricingGroup": "ordinary",
+  "rates": [
+    150,
+    230,
+    370,
+    450,
+    280,
+    410,
+    500
+  ],
+  "minimumVisit": 6000,
+  "metrikaId": 114980145,
+  "webmasterVerification": "58d14df227e84c41",
+  "heroPath": "images/hero-chisto60.webp",
+  "ogPath": "images/og-chisto60.jpg",
+  "heroLandmark": "Псковский кремль и Троицкий собор"
+}
